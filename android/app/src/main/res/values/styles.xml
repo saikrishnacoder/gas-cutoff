@@ -1,0 +1,10 @@
+<resources>
+    <color name="night">#0A111D</color>
+    <style name="GasGuardBase" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#14B8A6</item>
+        <item name="android:statusBarColor">@color/night</item>
+        <item name="android:navigationBarColor">@color/night</item>
+        <item name="android:windowBackground">@drawable/splash</item>
+    </style>
+    <style name="GasGuardTheme" parent="GasGuardBase"/>
+</resources>

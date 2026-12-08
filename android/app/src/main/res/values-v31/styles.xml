@@ -1,0 +1,4 @@
+<resources><style name="GasGuardTheme" parent="GasGuardBase">
+    <item name="android:windowSplashScreenBackground">@color/night</item>
+    <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_gasguard</item>
+</style></resources>

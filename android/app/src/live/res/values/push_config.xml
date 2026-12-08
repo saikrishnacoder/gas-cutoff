@@ -1,0 +1,7 @@
+<resources>
+    <!-- Supply these three PUBLIC Firebase Android client values from google-services.json. -->
+    <string name="google_app_id" translatable="false"></string>
+    <string name="gcm_defaultSenderId" translatable="false"></string>
+    <string name="project_id" translatable="false"></string>
+    <item type="string" name="google_api_key">@string/gasguard_firebase_web_key</item>
+</resources>

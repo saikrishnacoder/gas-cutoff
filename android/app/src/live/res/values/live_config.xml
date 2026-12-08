@@ -1,0 +1,5 @@
+<resources>
+    <!-- Set only a commissioned HTTPS origin and the Firebase web API key for its project. -->
+    <string name="gasguard_backend_origin" translatable="false"></string>
+    <string name="gasguard_firebase_web_key" translatable="false"></string>
+</resources>
